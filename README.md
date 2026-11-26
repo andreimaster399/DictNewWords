@@ -2,7 +2,8 @@
 
 
 # DictNewWords
-Can, I create fork?... Yes
+Is it open source?...  Yes.
 
 Программа для просмотра значения новых слов
-# OnlyRu
+Скоро будет сайт andreimaster399.github.io/DNW
+
