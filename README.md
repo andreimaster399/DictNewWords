@@ -5,5 +5,6 @@
 Is it open source?...  Yes.
 
 Программа для просмотра значения новых слов
+
 Скоро будет сайт andreimaster399.github.io/DNW
 
