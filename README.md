@@ -4,5 +4,5 @@
 # DictNewWords
 Is it open source?...  Yes.
 
-Oficial Site https://andreimaster399.github.io/dnwSite/
+Oficial Site https://andreimaster399.github.io/dnwsite/
 
